@@ -1,0 +1,70 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+*.sqlite
+*.log
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# -------------------------
+# Airflow
+# -------------------------
+airflow/airflow.cfg
+airflow/webserver_config.py
+airflow/airflow.db
+airflow/airflow.sqlite
+airflow/airflow-webserver.pid
+
+# Airflow logs (do NOT commit)
+logs/
+airflow/logs/
+*/logs/*
+
+# DAG serialization artifacts
+airflow/dags/__pycache__/
+
+# -------------------------
+# Docker
+# -------------------------
+# Local volumes
+pgdata/
+volumes/
+*/pgdata/*
+**/pgdata/*
+
+# -------------------------
+# Postgres
+# -------------------------
+postgres-data/
+data/
+*.sql~
+*.dump
+
+# -------------------------
+# OS / Editor junk files
+# -------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+
+# -------------------------
+# Project-specific
+# -------------------------
+# Do NOT commit secrets
+.env
+.env.local
+.env.dev
+.env.prod
